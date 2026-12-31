@@ -1,0 +1,4 @@
+# Original biomass Ridge and RF environment, Python 3.14.2
+numpy==2.4.4
+scipy==1.18.1
+scikit-learn==1.9.1

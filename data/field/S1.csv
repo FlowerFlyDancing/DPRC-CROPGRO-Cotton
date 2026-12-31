@@ -1,0 +1,11 @@
+cultivar,ecotype,parameter,value,unit
+IB0007,CO0005,EM-FL,31.82,photothermal days
+IB0007,CO0005,FL-SH,10.82,photothermal days
+IB0007,CO0005,FL-SD,15.18,photothermal days
+IB0007,CO0005,SD-PM,39.49,photothermal days
+IB0007,CO0005,FL-LF,64.72,photothermal days
+IB0007,CO0005,SLAVR,189.00,cm2/g
+IB0007,CO0005,SIZLF,323.89,cm2
+IB0007,CO0005,SFDUR,20.78,photothermal days
+IB0007,CO0005,SDPDV,26.53,seeds/boll
+IB0007,CO0005,PODUR,11.75,photothermal days

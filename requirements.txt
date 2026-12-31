@@ -1,0 +1,3 @@
+# For plotting. The scoring and daily model checks use the standard library.
+numpy>=1.26
+matplotlib>=3.10,<3.11
