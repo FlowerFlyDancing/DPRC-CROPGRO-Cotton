@@ -51,3 +51,9 @@ The four folds hold out one year at a time for fitting the corrections. All fold
 The package includes the fitted correction, search routines, archived predictions and data used for scoring. It supports checks of the published calculations and optional refits of the external regressors. It does not contain the complete modified crop simulator, original field workbooks, individual plant records, full daily weather and soil inputs, satellite imagery, or the simulation libraries used for pretraining. Training a coupled crop model from scratch requires additional inputs and software. The archived simulations and derived fluxes are model outputs.
 
 When reporting results, identify the repository commit, dataset version (Refit22), evaluation group and training yield weight. The [external regression notes](external/README.md) document differences observed when refitting in other software environments.
+
+## Citation and reuse
+
+For the Refit22 results, cite the [v1.0.0 release](https://github.com/FlowerFlyDancing/DPRC-CROPGRO-Cotton/releases/tag/v1.0.0) by Xianzhuang Zhang (Xinjiang University). GitHub reads [CITATION.cff](CITATION.cff) to generate a citation.
+
+The Python software uses the [MIT License](LICENSE). Data, model parameter files and documentation use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSES.md](LICENSES.md) for the scope of each license.

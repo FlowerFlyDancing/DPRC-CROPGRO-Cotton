@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: If you use the data, fitted parameters or code, please cite this version of the collection.
+title: 'DPRC-CROPGRO-Cotton: Processed field observations, model parameters and reproducible
+  analysis code for dry matter partitioning in cotton'
+type: software
+authors:
+- family-names: Zhang
+  given-names: Xianzhuang
+  affiliation: Xinjiang University
+version: 1.0.0
+date-released: '2026-12-31'
+repository-code: https://github.com/FlowerFlyDancing/DPRC-CROPGRO-Cotton
+url: https://github.com/FlowerFlyDancing/DPRC-CROPGRO-Cotton/releases/tag/v1.0.0
+license-url: https://github.com/FlowerFlyDancing/DPRC-CROPGRO-Cotton/blob/v1.0.0/LICENSES.md
+abstract: This collection accompanies a study of root, stem and leaf dry matter partitioning
+  in drip-irrigated cotton at Huaxing Farm, Changji, Xinjiang, China, in 2023–2026. It contains
+  121 pairs of leaf and stem dry mass observations and 22 seed cotton yields from 22 treatment–year
+  combinations. A separate 2026 evaluation includes 70 root dry mass means across 14 cultivar–treatment
+  combinations and five dates. Root measurements were excluded from fitting. The Python code
+  implements the daily allocation correction (DPRC) and reproduces the statistical comparisons
+  and figures from archived predictions. The release also includes fitted parameters, model
+  selection diagnostics and instructions for optional regression refits. Full seasonal retraining
+  requires a compatible instrumented crop simulator and additional inputs, which are outside
+  this release.
+keywords:
+- CROPGRO-Cotton
+- DSSAT
+- cotton
+- Gossypium hirsutum
+- dry matter partitioning
+- root dry mass
+- seed cotton yield
+- crop modelling
+- machine learning
+- drip irrigation
+- Xinjiang
