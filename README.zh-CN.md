@@ -34,6 +34,6 @@ python -B plotting/render.py
 
 ## 引用和许可
 
-引用本研究的 Refit22 数据和代码时，请注明作者张宪壮（新疆大学）及所用版本 [v1.0.0](https://github.com/FlowerFlyDancing/DPRC-CROPGRO-Cotton/releases/tag/v1.0.0)。英文引用信息见 [CITATION.cff](CITATION.cff)。
+引用本研究的 Refit22 数据和代码时，请注明作者张宪壮（新疆大学）及所用版本 [v1.0.0](https://github.com/FlowerFlyDancing/DPRC-CROPGRO-Cotton/releases/tag/v1.0.0)。论文中请引用该版本的 DOI [10.5281/zenodo.25824974](https://doi.org/10.5281/zenodo.25824974)。英文引用信息见 [CITATION.cff](CITATION.cff)。
 
 Python 代码采用 [MIT 许可证](LICENSE)。处理后的数据、模拟结果、模型参数文件和说明文档采用 [CC BY 4.0 许可协议](https://creativecommons.org/licenses/by/4.0/)。各类文件的适用范围见 [LICENSES.md](LICENSES.md)。

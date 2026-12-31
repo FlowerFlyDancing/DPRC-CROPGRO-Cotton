@@ -1,6 +1,6 @@
 # DPRC for CROPGRO-Cotton
 
-[中文说明](README.zh-CN.md)
+[中文说明](README.zh-CN.md) · [Archived version 1.0.0](https://doi.org/10.5281/zenodo.25824974)
 
 Processed observations, fitted parameters and Python code for a study of dry matter allocation in drip-irrigated cotton at Changji, Xinjiang, China, in 2023–2026. **Refit22** identifies the analysis with 22 treatment–year combinations, including the 2025 T6 treatment.
 
@@ -54,6 +54,6 @@ When reporting results, identify the repository commit, dataset version (Refit22
 
 ## Citation and reuse
 
-For the Refit22 results, cite the [v1.0.0 release](https://github.com/FlowerFlyDancing/DPRC-CROPGRO-Cotton/releases/tag/v1.0.0) by Xianzhuang Zhang (Xinjiang University). GitHub reads [CITATION.cff](CITATION.cff) to generate a citation.
+For the Refit22 results, cite the [v1.0.0 release](https://github.com/FlowerFlyDancing/DPRC-CROPGRO-Cotton/releases/tag/v1.0.0) by Xianzhuang Zhang (Xinjiang University). The version DOI is [10.5281/zenodo.25824974](https://doi.org/10.5281/zenodo.25824974). GitHub reads [CITATION.cff](CITATION.cff) to generate a citation.
 
 The Python software uses the [MIT License](LICENSE). Data, model parameter files and documentation use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSES.md](LICENSES.md) for the scope of each license.
